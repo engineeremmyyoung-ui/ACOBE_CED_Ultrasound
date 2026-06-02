@@ -1,0 +1,1 @@
+This paper presents a translational investigation of an Adaptive Contrast-Optimized Boundary Extraction (ACOBE) framework, wherein Adaptive Histogram Equalization (AHE) is systematically coupled with a Hybrid Ant and Bee Colony Optimization (HABCO) strategy to dynamically configure Canny edge detection parameters. 
